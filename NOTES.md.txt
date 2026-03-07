@@ -1,0 +1,20 @@
+# CMake 
+First important lesson we added things to CMakeLists.txt, then had to File > Reload Make Project
+This gave us the `default` CMake profile, which is just a build configuration
+
+# VSCode
+ctrl+shift+p brings up the command palette in vscode
+"CMake: Select configure preset" then "default" selected the default config
+"CMake: Configure" configured (though it was already in progress)
+"CMake: Build" built
+
+Has "Compare active file with..." in command palette! v v useful honestly
+
+# Terminal
+These are equivalent to the above
+`cmake --configure default`
+`cmake --build --configure default`
+
+After updating metadata, you need to run the CMake configure command.
+
+Build targets and other things about the CMakeLists.txt file are available on Juce's CMake API docs. You can maybe set an android app there? There's also a synth setting?
